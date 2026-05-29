@@ -21,7 +21,7 @@ export const MatrizView: React.FC<IMatrizProps> = (props) => {
   const [candidatos, setCandidatos] = useState<ICandidato[]>([]);
   const [propuestasAplanadas, setPropuestasAplanadas] = useState<IPropuestaFiltro[]>([]);
   const [propuestasSeleccionadas, setPropuestasSeleccionadas] = useState<string[]>([]);
-  const [ejeFiltro, setEjeFiltro] = useState<string>('todos');
+  const [ejeFiltro, setEjeFiltro] = useState<string>('economia');
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [revelados, setRevelados] = useState<Record<string, boolean>>({});
 
@@ -35,7 +35,6 @@ export const MatrizView: React.FC<IMatrizProps> = (props) => {
   const [sectorLimiteAlcanzado, setSectorLimiteAlcanzado] = useState<string | null>(null);
 
   const ejes = [
-    { id: 'todos', nombre: 'Todos los Sectores' },
     { id: 'economia', nombre: 'Economía y Empleo' },
     { id: 'seguridad', nombre: 'Seguridad' },
     { id: 'justicia', nombre: 'Justicia y Ley' },
